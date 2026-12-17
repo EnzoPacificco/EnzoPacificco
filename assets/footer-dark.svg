@@ -1,0 +1,27 @@
+<svg width="900" height="72" viewBox="0 0 900 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footLine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#6366F1" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#2DD4BF" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .foot {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12.5px;
+      fill: #64748B;
+      letter-spacing: 0.06em;
+    }
+    .lambda {
+      fill: #38BDF8;
+      font-weight: 700;
+    }
+  </style>
+  <line x1="60" y1="16" x2="840" y2="16" stroke="url(#footLine)" stroke-width="1.5"/>
+  <text x="450" y="48" text-anchor="middle" class="foot">
+    <tspan class="lambda">λ</tspan>  ·  simple architecture, fast shipping, clean code  ·  <tspan class="lambda">EOF</tspan>
+  </text>
+</svg>

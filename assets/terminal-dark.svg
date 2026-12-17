@@ -1,0 +1,149 @@
+<svg width="900" height="310" viewBox="0 0 900 310" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="asciiGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect width="900" height="310" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .bar-title {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      fill: #64748B;
+    }
+    .cmd-user {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #38BDF8;
+    }
+    .cmd-host {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      font-weight: 700;
+      fill: #818CF8;
+    }
+    .sep {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #334155;
+    }
+    .key {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      fill: #38BDF8;
+    }
+    .colon {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #475569;
+    }
+    .val {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #E2E8F0;
+    }
+    .val-accent {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #2DD4BF;
+      font-weight: 600;
+    }
+    .val-dim {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      fill: #94A3B8;
+    }
+    .ascii {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 14px;
+      font-weight: 700;
+      fill: url(#asciiGrad);
+      white-space: pre;
+    }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <rect width="900" height="310" fill="url(#termBg)"/>
+
+    <!-- Window Title Bar -->
+    <rect width="900" height="38" fill="#161B22"/>
+    <line x1="0" y1="38" x2="900" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="19" r="5.5" fill="#EF4444" fill-opacity="0.85"/>
+    <circle cx="40" cy="19" r="5.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <circle cx="58" cy="19" r="5.5" fill="#22C55E" fill-opacity="0.85"/>
+    <text x="450" y="23" text-anchor="middle" class="bar-title">enzo@linux — fastfetch</text>
+
+    <!-- Left ASCII Lambda Art -->
+    <g transform="translate(52, 92)">
+      <text x="0" y="0" class="ascii" xml:space="preserve">      ██╗     </text>
+      <text x="0" y="20" class="ascii" xml:space="preserve">      ╚██╗    </text>
+      <text x="0" y="40" class="ascii" xml:space="preserve">       ╚██╗   </text>
+      <text x="0" y="60" class="ascii" xml:space="preserve">       ██╔██╗ </text>
+      <text x="0" y="80" class="ascii" xml:space="preserve">      ██╔╝╚██╗</text>
+      <text x="0" y="100" class="ascii" xml:space="preserve">     ██╔╝  ╚██╗</text>
+      <text x="0" y="120" class="ascii" xml:space="preserve">    ╚═╝     ╚═╝</text>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="230" y1="64" x2="230" y2="274" stroke="#1E293B" stroke-width="1"/>
+
+    <!-- Right Info Block -->
+    <g transform="translate(262, 74)">
+      <text x="0" y="0" class="cmd-user">enzo<tspan class="colon">@</tspan><tspan class="cmd-host">pacificco</tspan></text>
+      <text x="0" y="18" class="sep">────────────────────────────────────────────────────</text>
+
+      <text x="0" y="42" class="key">Role</text>
+      <text x="108" y="42" class="colon">:</text>
+      <text x="122" y="42" class="val">Full-Stack Engineer &amp; Product Builder</text>
+
+      <text x="0" y="66" class="key">Studio</text>
+      <text x="108" y="66" class="colon">:</text>
+      <text x="122" y="66" class="val-accent">CMC Intelligence</text>
+
+      <text x="0" y="90" class="key">OS</text>
+      <text x="108" y="90" class="colon">:</text>
+      <text x="122" y="90" class="val">Linux (open-source enthusiast)</text>
+
+      <text x="0" y="114" class="key">Languages</text>
+      <text x="108" y="114" class="colon">:</text>
+      <text x="122" y="114" class="val">TypeScript · JavaScript · Shell · Luau · HTML/CSS</text>
+
+      <text x="0" y="138" class="key">Stack</text>
+      <text x="108" y="138" class="colon">:</text>
+      <text x="122" y="138" class="val">Node.js · React · WebRTC · Socket.io · Canvas 2D</text>
+
+      <text x="0" y="162" class="key">Workflow</text>
+      <text x="108" y="162" class="colon">:</text>
+      <text x="122" y="162" class="val">Clean Code · Mobile-First · AI-Augmented Shipping</text>
+
+      <text x="0" y="186" class="key">Location</text>
+      <text x="108" y="186" class="colon">:</text>
+      <text x="122" y="186" class="val-dim">Brazil (UTC-3)</text>
+
+      <!-- Terminal Color Swatches -->
+      <g transform="translate(0, 206)">
+        <rect x="0" y="0" width="22" height="10" rx="2" fill="#1E293B"/>
+        <rect x="28" y="0" width="22" height="10" rx="2" fill="#EF4444"/>
+        <rect x="56" y="0" width="22" height="10" rx="2" fill="#22C55E"/>
+        <rect x="84" y="0" width="22" height="10" rx="2" fill="#F59E0B"/>
+        <rect x="112" y="0" width="22" height="10" rx="2" fill="#38BDF8"/>
+        <rect x="140" y="0" width="22" height="10" rx="2" fill="#818CF8"/>
+        <rect x="168" y="0" width="22" height="10" rx="2" fill="#2DD4BF"/>
+        <rect x="196" y="0" width="22" height="10" rx="2" fill="#E2E8F0"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="309" rx="13.5" stroke="#1E293B" stroke-width="1"/>
+</svg>

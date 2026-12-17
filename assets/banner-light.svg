@@ -1,0 +1,146 @@
+<svg width="900" height="240" viewBox="0 0 900 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="55%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 120) rotate(20) scale(260 150)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 80) rotate(-15) scale(240 140)">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0.3"/>
+    </linearGradient>
+
+    <linearGradient id="lambdaGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.35"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="900" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      font-size: 38px;
+      fill: #0F172A;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+      fill: #475569;
+      letter-spacing: 0.02em;
+    }
+    .prompt {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 13px;
+      fill: #0284C7;
+      font-weight: 600;
+    }
+    .pill-text {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      fill: #334155;
+    }
+    .lambda-glyph {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 112px;
+      font-weight: 700;
+      fill: url(#lambdaGrad);
+    }
+    .cursor {
+      animation: blink 1.1s steps(2, start) infinite;
+    }
+    .pulse-ring {
+      transform-origin: 760px 120px;
+      animation: pulse 4s ease-in-out infinite;
+    }
+    .float-slow {
+      animation: floatY 5s ease-in-out infinite;
+    }
+    .status-dot {
+      animation: statusPulse 2.4s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.35; transform: scale(1); }
+      50% { opacity: 0.7; transform: scale(1.04); }
+    }
+    @keyframes floatY {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    @keyframes statusPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="900" height="240" fill="url(#bgGrad)"/>
+    <rect width="900" height="240" fill="url(#dotGrid)"/>
+    <rect width="900" height="240" fill="url(#glowLeft)"/>
+    <rect width="900" height="240" fill="url(#glowRight)"/>
+
+    <rect x="0" y="0" width="900" height="3" fill="url(#accentLine)"/>
+
+    <g class="pulse-ring">
+      <circle cx="760" cy="120" r="78" stroke="#0284C7" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="760" cy="120" r="58" stroke="#4F46E5" stroke-opacity="0.25" stroke-width="1"/>
+    </g>
+    <g class="float-slow">
+      <text x="760" y="156" text-anchor="middle" class="lambda-glyph">λ</text>
+    </g>
+
+    <g transform="translate(52, 54)">
+      <circle cx="5" cy="-4" r="4" fill="#16A34A" class="status-dot"/>
+      <text x="18" y="0" class="prompt">~/enzo-pacificco</text>
+      <text x="156" y="0" class="subtitle">$ whoami</text>
+      <rect x="228" y="-11" width="7" height="14" rx="1.5" fill="#0284C7" class="cursor"/>
+    </g>
+
+    <text x="52" y="114" class="title">Enzo Pacificco</text>
+    <text x="52" y="144" class="subtitle">Full-Stack Engineer &amp; Builder @ CMC Intelligence</text>
+    <rect x="52" y="160" width="240" height="2" rx="1" fill="url(#accentLine)"/>
+
+    <g transform="translate(52, 180)">
+      <rect x="0" y="0" width="114" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="57" y="17" text-anchor="middle" class="pill-text">TypeScript</text>
+
+      <rect x="124" y="0" width="128" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="188" y="17" text-anchor="middle" class="pill-text">Real-Time Web</text>
+
+      <rect x="262" y="0" width="108" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="316" y="17" text-anchor="middle" class="pill-text">Linux &amp; CLI</text>
+
+      <rect x="380" y="0" width="144" height="26" rx="13" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="452" y="17" text-anchor="middle" class="pill-text">AI-Augmented Dev</text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="899" height="239" rx="15.5" stroke="#CBD5E1" stroke-width="1"/>
+</svg>
